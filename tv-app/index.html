@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>SafeTube TV</title>
+<link rel="stylesheet" href="css/app.css">
+<script src="$WEBAPIS/webapis/webapis.js"></script>
+<script src="js/config.js"></script>
+<script defer src="js/app.js"></script>
+</head>
+<body>
+<header><div class="brand"><span class="mark">▶</span> SafeTube</div><div class="remote-hint">Navigate with your Samsung remote</div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">YOUR HOME VIDEO LIBRARY</p><h1>Watch what<br>matters to you.</h1><p class="lead">A TV-first library for videos you own or are licensed to show.</p><button id="browse" class="focusable primary">Browse videos</button></div><div class="hero-art"><div class="play">▶</div></div></section>
+<section class="library"><div class="section-title"><h2>Video library</h2><span id="status">Connecting to SafeTube server…</span></div><div id="grid" class="grid"></div></section>
+</main>
+<div id="player" class="player hidden"><div class="player-head"><button id="back" class="focusable secondary">← Back</button><span id="playingTitle">Player</span></div><div id="avSurface" class="av-surface"></div><div id="playerStatus" class="player-status">Preparing…</div></div>
+<footer><span>SafeTube TV</span><span>Independent app · Not affiliated with YouTube</span></footer>
+</body></html>
